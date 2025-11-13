@@ -5,7 +5,7 @@ const { renderResult } = require( "../utils/resultRenderer" );
 const { minimatch } = require( "minimatch" );
 
 
-const testFileGlob = "**/*{Spec,Test,Tests}.cfc"; // <-- should be configurable
+const testFileGlob = "**/{*{Spec,Specs,Test,Tests},test_*}.{cfc,bx}";
 // TODO: Enable this for Boxlang Files too. There should be a way to detect this rather than hardcoding it.
 const languageId = "cfml"; // The language ID for CFML files
 const cfcFileGlob = "**/*.cfc";
